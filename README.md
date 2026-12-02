@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Dominic 👋
 
-<!--
-**wurrupdom/wurrupdom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ProofStack Labs** — practical AI automation for small teams.
 
-Here are some ideas to get you started:
+I build tools that save hours of repetitive work, and I check AI output so you can trust it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I can help with
+- 🔧 **Workflow automation** — scripts that run your routine tasks on their own
+- 🔌 **Python / API integration** — connect the services you already use
+- ✅ **Test automation** — test suites that catch problems before your users do
+- 🔍 **AI output verification** — reports that check whether AI results are correct
+
+### Find me
+- 🛒 Store: https://whop.com/wurrupdom-github-io/
+- 🌐 Site: https://wurrupdom.github.io/dominic-tools-site/
+
+Languages: Korean · English
